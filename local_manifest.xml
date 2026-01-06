@@ -3,12 +3,15 @@
    <remote name="Anythingat25"
 	    fetch="https://github.com/Anything-at-25-00"
 	    clone-depth="1" />
+	<remote name="ogorod"
+            fetch="https://github.com/Ogorodnik797"
+            clone-depth="1" />
 	<remote name="rem"
             fetch="https://github.com/Andreyka445"
             clone-depth="1" />
 
  <!-- Device -->
- <project path="device/tecno/LH7n" name="android_device_tecno_LH7n" remote="rem" revision="mistos-16-lh7n" />
+ <project path="device/tecno/LH7n" name="android_device_tecno_LH7n" remote="ogorod" revision="miku" />
 
  <!-- Kernel -->
  <project path="device/tecno/LH7n-kernel" name="android_device_tecno_LH7n-kernel" remote="Anythingat25" revision="fifteen" />
@@ -25,6 +28,6 @@
  <!-- Device Support stuffs -->
  <project path="hardware/mediatek" name="android_hardware_mediatek" remote="Anythingat25" revision="sixteen" />
  <project path="hardware/millennium" name="hardware_millennium" remote="Anythingat25" revision="sixteen" />
- <project path="device/mediatek/sepolicy_vndr" name="android_device_mediatek_sepolicy_vndr" remote="Anythingat25" revision="sixteen"/>
+ <project path="device/mediatek/sepolicy_vndr" name="android_device_mediatek_sepolicy_vndr" remote="rem" revision="sixteen"/>
  <project path="vendor/mediatek/ims" name="android_vendor_mediatek_ims" remote="Anythingat25" revision="android-16" />
 </manifest>
