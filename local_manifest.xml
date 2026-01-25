@@ -8,7 +8,7 @@
             clone-depth="1" />
 
  <!-- Device -->
- <project path="device/tecno/LH7n" name="android_device_tecno_LH7n" remote="ogorod" revision="miku" />
+ <project path="device/tecno/LH7n" name="android_device_tecno_LH7n" remote="ogorod" revision="avium" />
 
  <!-- Kernel -->
  <project path="device/tecno/LH7n-kernel" name="android_device_tecno_LH7n-kernel" remote="Anythingat25" revision="fifteen" />
